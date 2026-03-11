@@ -1,0 +1,288 @@
+:root {
+  color: #1b1b1b;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fffaf5;
+}
+
+.app {
+  color: #202020;
+}
+
+.hero {
+  background: #fdf4ec;
+  padding: 1.25rem 5vw 4rem;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  margin: 0;
+  color: #d8482d;
+  text-transform: lowercase;
+}
+
+.navLinks {
+  display: flex;
+  gap: 1.2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-weight: 600;
+}
+
+.navActions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btnPrimary {
+  background: #dd4f33;
+  color: #fff;
+}
+
+.btnGhost {
+  background: #fff;
+  color: #dd4f33;
+  border: 1px solid #dd4f33;
+}
+
+.heroContent {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero h2 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin: 0.5rem 0;
+}
+
+.rating {
+  color: #dd4f33;
+  font-weight: 700;
+}
+
+.subText {
+  color: #494949;
+}
+
+.note {
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.heroImage {
+  width: 100%;
+  border-radius: 1rem;
+  object-fit: cover;
+  max-height: 420px;
+}
+
+.section {
+  padding: 4rem 5vw;
+}
+
+.section h3 {
+  margin-top: 0;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.featureGrid {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 0.85rem;
+  padding: 0.9rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 0.6rem;
+  margin-bottom: 0.55rem;
+}
+
+.card h4 {
+  margin: 0.25rem 0;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.split img {
+  width: 100%;
+  border-radius: 1rem;
+}
+
+.steps {
+  padding-left: 1.1rem;
+  line-height: 1.9;
+}
+
+.menuGrid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.menuImage {
+  width: 100%;
+  border-radius: 0.85rem;
+}
+
+.banner {
+  background-image: url("/images/addons-dessert-desktop.webp");
+  background-size: cover;
+  background-position: center;
+  min-height: 230px;
+  border-radius: 1rem;
+  margin: 0 5vw;
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+}
+
+.banner h3,
+.banner p {
+  max-width: 600px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.testimonials {
+  background: #fff;
+}
+
+.testimonialGrid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.quote {
+  background: #fdf4ec;
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.quoteAccent {
+  background: #e6f3ff;
+}
+
+.faq {
+  background: #fffdfb;
+}
+
+.faqList {
+  max-width: 760px;
+}
+
+.faqItem {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 0.65rem;
+  padding: 0.85rem 1rem;
+  margin: 0.6rem 0;
+}
+
+.cta {
+  background: #fff;
+}
+
+.ctaBody {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  background: #fdf4ec;
+  border-radius: 1rem 1rem 0 0;
+  overflow: hidden;
+}
+
+.ctaBody > div {
+  padding: 2rem;
+}
+
+.ctaBody img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.seeds {
+  width: 100%;
+  display: block;
+}
+
+.footer {
+  padding: 2.5rem 5vw;
+  background: #fdf4ec;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .featureGrid,
+  .menuGrid,
+  .testimonialGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .heroContent,
+  .split,
+  .ctaBody {
+    grid-template-columns: 1fr;
+  }
+
+  .navLinks {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .featureGrid,
+  .menuGrid,
+  .testimonialGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .navActions {
+    width: 100%;
+  }
+
+  .navActions .btn {
+    flex: 1;
+  }
+}
