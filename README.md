@@ -61,3 +61,35 @@ src
 ## Getting Started
 
 ### Clone the repository
+https://github.com/M-gatwiri/Hello-chef-clone-react.git
+
+
+### Navigate into the project folder
+cd hello-chef-react-clone
+
+
+### Install dependencies
+npm install
+
+
+### Run the development server
+
+The project will run locally at:
+http://localhost:5173
+
+
+---
+
+## Future Improvements
+- Improve responsiveness for mobile devices
+- Add additional sections from the original Hello Chef website
+- Improve component reusability
+- Add routing using React Router
+- Deploy the project online
+
+---
+
+## Author
+**Mercy Gatwiri**
+
+This project was built as part of my journey learning **React and modern front-end development**.
